@@ -1,0 +1,32 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="3.0">
+    <attributes>
+        <attribute name="name" value=""/>
+        <attribute name="authors" value="Tec_Dev_2023"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2023-04-27 03:21:17 "/>
+        <attribute name="created" value="VGVjX0Rldl8yMDIzO0VTTjExOE5HOVBONFQzOzIwMjMtMDQtMjc7IjAzOjA2OjAzICI7MzA4Mg=="/>
+        <attribute name="edited" value="VGVjX0Rldl8yMDIzO0VTTjExOE5HOVBONFQzOzIwMjMtMDQtMjc7IjAzOjIxOjE3ICI7MTszMTky"/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="placa" type="String" array="False" size=""/>
+            <output expression="&quot;Fale se o &#250;ltimo n&#250;mero da placa do seu carro &#233; par ou &#237;mpar&quot;" newline="True"/>
+            <input variable="placa"/>
+            <if expression="placa = &quot;par&quot;">
+                <then>
+                    <output expression="&quot;Voc&#234; pode dirigir na Segunda, Quarta e Sexta!&quot;" newline="True"/>
+                </then>
+                <else>
+                    <if expression="placa = &quot;&#237;mpar&quot;">
+                        <then>
+                            <output expression="&quot;Voc&#234; pode dirigir na Ter&#231;a, Quarta e Quinta!&quot;" newline="True"/>
+                        </then>
+                        <else/>
+                    </if>
+                </else>
+            </if>
+        </body>
+    </function>
+</flowgorithm>

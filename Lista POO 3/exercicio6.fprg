@@ -1,0 +1,21 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="3.0">
+    <attributes>
+        <attribute name="name" value=""/>
+        <attribute name="authors" value="Aluno"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2023-04-13 07:20:32 "/>
+        <attribute name="created" value="QWx1bm87RVNOMTE4Tkc5UE40VDM7MjAyMy0wNC0xMzsiMDc6MTA6MDUgIjsyNjI5"/>
+        <attribute name="edited" value="QWx1bm87RVNOMTE4Tkc5UE40VDM7MjAyMy0wNC0xMzsiMDc6MjA6MzIgIjsxOzI3Mzg="/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="Peso, valor" type="Real" array="False" size=""/>
+            <output expression="&quot; Informe o seu Peso&quot;" newline="True"/>
+            <input variable="Peso"/>
+            <assign variable="valor" expression="Peso * 0.035"/>
+            <output expression="&quot;Voc&#234; deve beber &quot; &amp;valor&amp; &quot; litros por dia&quot;" newline="True"/>
+        </body>
+    </function>
+</flowgorithm>

@@ -1,0 +1,30 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="3.0">
+    <attributes>
+        <attribute name="name" value=""/>
+        <attribute name="authors" value="Tec_Dev_2023"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2023-05-04 07:17:18 "/>
+        <attribute name="created" value="VGVjX0Rldl8yMDIzO0VTTjExOE5HOVBONFQzOzIwMjMtMDUtMDQ7IjA3OjEwOjIxICI7MzA3Nw=="/>
+        <attribute name="edited" value="VGVjX0Rldl8yMDIzO0VTTjExOE5HOVBONFQzOzIwMjMtMDUtMDQ7IjA3OjE3OjE4ICI7MTszMTk4"/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="usuario, senha" type="String" array="False" size=""/>
+            <output expression="&quot;Para acessar o Site, responda estas duas perguntas!&quot;" newline="True"/>
+            <output expression="&quot;Nome do Us&#250;ario:&quot;" newline="True"/>
+            <input variable="usuario"/>
+            <output expression="&quot;Senha do Usuario:&quot;" newline="True"/>
+            <input variable="senha"/>
+            <if expression="(usuario = &quot;Anonimo&quot;) &amp;&amp; (senha = &quot;S3nh@&quot;)">
+                <then>
+                    <output expression="&quot;Voc&#234; tem permiss&#227;o para acessar o Site!&quot;" newline="True"/>
+                </then>
+                <else>
+                    <output expression="&quot;Voc&#234; n&#227;o tem permiss&#227;o para acessar o Site! Senha ou Us&#250;ario errado!&quot;" newline="True"/>
+                </else>
+            </if>
+        </body>
+    </function>
+</flowgorithm>

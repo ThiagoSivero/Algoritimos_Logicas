@@ -1,0 +1,42 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="3.0">
+    <attributes>
+        <attribute name="name" value=""/>
+        <attribute name="authors" value="Aluno"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2023-03-23 10:59:47 "/>
+        <attribute name="created" value="QWx1bm87RVNOMTE4Tkc5UE40VDM7MjAyMy0wMy0yMzsiMDk6NDU6MTUgIjsyNjQw"/>
+        <attribute name="edited" value="QWx1bm87RVNOMTE4Tkc5UE40VDM7MjAyMy0wMy0yMzsiMTA6NTk6NDcgIjsxOzI3NTA="/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="opcao, quantidade" type="Integer" array="False" size=""/>
+            <declare name="valorTotal" type="Real" array="False" size=""/>
+            <output expression="&quot;informe a op&#231;&#227;o desejada: &quot;" newline="True"/>
+            <output expression="&quot;MENU DE OP&#199;&#195;O&quot;" newline="True"/>
+            <output expression="&quot;1, pastel - R$ 5,00&quot;" newline="True"/>
+            <output expression="&quot;2. Sorvete - R$ 2,50&quot;" newline="True"/>
+            <output expression="&quot;3. P&#227;o de queijo - R$ 3,50&quot;" newline="True"/>
+            <input variable="opcao"/>
+            <output expression="&quot;informe a quantidade desejada&quot;" newline="True"/>
+            <input variable="quantidade"/>
+            <if expression="opcao = 1">
+                <then>
+                    <assign variable="valorTotal" expression="quantidade * 4.50"/>
+                </then>
+                <else>
+                    <if expression="opcao = 2">
+                        <then>
+                            <assign variable="valorTotal" expression="quantidade * 2.50"/>
+                        </then>
+                        <else>
+                            <assign variable="valorTotal" expression="quantidade * 3.50"/>
+                        </else>
+                    </if>
+                </else>
+            </if>
+            <output expression="&quot;O valor total &#233; &quot;&amp;valorTotal&amp; &quot;!&quot;" newline="True"/>
+        </body>
+    </function>
+</flowgorithm>

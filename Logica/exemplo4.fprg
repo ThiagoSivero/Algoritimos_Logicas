@@ -1,0 +1,26 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="3.0">
+    <attributes>
+        <attribute name="name" value=""/>
+        <attribute name="authors" value="Aluno"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2023-03-31 01:31:03 "/>
+        <attribute name="created" value="QWx1bm87RVNOMTE4Tkc5UE40VDM7MjAyMy0wMy0zMTsiMTI6NDY6MDAgIjsyNjI4"/>
+        <attribute name="edited" value="QWx1bm87RVNOMTE4Tkc5UE40VDM7MjAyMy0wMy0zMTsiMDE6MzE6MDMgIjsxOzI3MzE="/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="basemaior, basemenor, altura" type="Integer" array="False" size=""/>
+            <declare name="valor" type="Real" array="False" size=""/>
+            <output expression="&quot;informe o valor da basemaior&quot;" newline="True"/>
+            <input variable="basemaior"/>
+            <output expression="&quot;Informe o Valor da basemenor&quot;" newline="True"/>
+            <input variable="basemenor"/>
+            <output expression="&quot;Informe o valor da altura&quot;" newline="True"/>
+            <input variable="altura"/>
+            <assign variable="valor" expression="(basemaior + basemenor) * altura/2"/>
+            <output expression="&quot;o valor &#233; &quot;&amp;valor&amp;&quot; metros quadrados&quot;" newline="True"/>
+        </body>
+    </function>
+</flowgorithm>

@@ -1,0 +1,41 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="3.0">
+    <attributes>
+        <attribute name="name" value=""/>
+        <attribute name="authors" value="Aluno"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2023-04-13 08:06:14 "/>
+        <attribute name="created" value="QWx1bm87RVNOMTE4Tkc5UE40VDM7MjAyMy0wNC0xMzsiMDc6NTY6NDggIjsyNjQ2"/>
+        <attribute name="edited" value="QWx1bm87RVNOMTE4Tkc5UE40VDM7MjAyMy0wNC0xMzsiMDg6MDY6MTQgIjsxOzI3NDM="/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="idade" type="Integer" array="False" size=""/>
+            <output expression="&quot;Nos informe sua idade&quot;" newline="True"/>
+            <input variable="idade"/>
+            <if expression="(idade&gt;=16)&amp;&amp;(idade&lt;=17)">
+                <then>
+                    <output expression="&quot;Seu voto &#233; obrigatorio&quot;" newline="True"/>
+                </then>
+                <else>
+                    <if expression="idade&lt;=16">
+                        <then>
+                            <output expression="&quot;Voc&#234; n&#227;o vota&quot;" newline="True"/>
+                        </then>
+                        <else>
+                            <if expression="idade&gt;=70">
+                                <then>
+                                    <output expression="&quot;Seu voto &#233; opcional&quot;" newline="True"/>
+                                </then>
+                                <else>
+                                    <output expression="&quot;Seu voto &#233; obrigatorio&quot;" newline="True"/>
+                                </else>
+                            </if>
+                        </else>
+                    </if>
+                </else>
+            </if>
+        </body>
+    </function>
+</flowgorithm>

@@ -1,0 +1,29 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="3.0">
+    <attributes>
+        <attribute name="name" value=""/>
+        <attribute name="authors" value="Aluno"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2023-04-13 07:54:51 "/>
+        <attribute name="created" value="QWx1bm87RVNOMTE4Tkc5UE40VDM7MjAyMy0wNC0xMzsiMDc6NDg6MTcgIjsyNjQz"/>
+        <attribute name="edited" value="QWx1bm87RVNOMTE4Tkc5UE40VDM7MjAyMy0wNC0xMzsiMDc6NTQ6NTEgIjsxOzI3NDY="/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="nome, senha" type="String" array="False" size=""/>
+            <output expression="&quot;Digite seu nome&quot;" newline="True"/>
+            <input variable="nome"/>
+            <output expression="&quot;Digite a senha&quot;" newline="True"/>
+            <input variable="senha"/>
+            <if expression="senha=&quot;abc23&quot;">
+                <then>
+                    <output expression="&quot;Senhor&quot;&amp;nome&amp;&quot;, voc&#234; tem permiss&#227;o de acessar aqui&quot;" newline="True"/>
+                </then>
+                <else>
+                    <output expression="&quot;Senhor&quot;&amp;nome&amp;&quot;, voc&#234; N&#195;O tem permiss&#227;o de acessar aqui&quot;" newline="True"/>
+                </else>
+            </if>
+        </body>
+    </function>
+</flowgorithm>

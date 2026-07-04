@@ -1,0 +1,67 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="3.0">
+    <attributes>
+        <attribute name="name" value=""/>
+        <attribute name="authors" value="Aluno"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2023-04-13 11:11:40 "/>
+        <attribute name="created" value="QWx1bm87RVNOMTE4Tkc5UE40VDM7MjAyMy0wNC0xMzsiMTA6NTE6MzQgIjsyNjMw"/>
+        <attribute name="edited" value="QWx1bm87RVNOMTE4Tkc5UE40VDM7MjAyMy0wNC0xMzsiMTE6MTE6NDAgIjsxOzI3MzI="/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="dia" type="Integer" array="False" size=""/>
+            <output expression="&quot;Informe um numero&quot;" newline="True"/>
+            <input variable="dia"/>
+            <if expression="dia=1">
+                <then>
+                    <output expression="&quot;domingo&quot;" newline="True"/>
+                </then>
+                <else/>
+            </if>
+            <if expression="dia=2">
+                <then>
+                    <output expression="&quot;segunda&quot;" newline="True"/>
+                </then>
+                <else/>
+            </if>
+            <if expression="dia=3">
+                <then>
+                    <output expression="&quot;Ter&#231;a&quot;" newline="True"/>
+                </then>
+                <else/>
+            </if>
+            <if expression="dia=4">
+                <then>
+                    <output expression="&quot;Quarta&quot;" newline="True"/>
+                </then>
+                <else/>
+            </if>
+            <if expression="dia=5">
+                <then>
+                    <output expression="&quot;Quinta&quot;" newline="True"/>
+                </then>
+                <else/>
+            </if>
+            <if expression="dia=6">
+                <then>
+                    <output expression="&quot;Sexta&quot;" newline="True"/>
+                </then>
+                <else/>
+            </if>
+            <if expression="dia=7">
+                <then>
+                    <output expression="&quot;Sabado&quot;" newline="True"/>
+                </then>
+                <else/>
+            </if>
+            <if expression="dia &gt; 7">
+                <then>
+                    <output expression="&quot;INV&#193;LIDO&quot;" newline="True"/>
+                </then>
+                <else/>
+            </if>
+        </body>
+    </function>
+</flowgorithm>

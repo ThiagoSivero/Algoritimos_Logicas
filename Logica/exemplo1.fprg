@@ -1,0 +1,23 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="3.0">
+    <attributes>
+        <attribute name="name" value=""/>
+        <attribute name="authors" value="Aluno"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2023-03-31 01:42:43 "/>
+        <attribute name="created" value="QWx1bm87RVNOMTE4Tkc5UE40VDM7MjAyMy0wMy0yMzsiMDg6MDQ6MTMgIjsyNjMy"/>
+        <attribute name="edited" value="QWx1bm87RVNOMTE4Tkc5UE40VDM7MjAyMy0wMy0zMTsiMDE6NDI6NDMgIjsyOzI3Mzg="/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="numero1, numero2, soma" type="Integer" array="False" size=""/>
+            <output expression="&quot;informe o valor 1&quot;" newline="True"/>
+            <input variable="numero1"/>
+            <output expression="&quot;informe o valor 2&quot;" newline="True"/>
+            <input variable="numero2"/>
+            <assign variable="soma" expression="numero1 + numero2"/>
+            <output expression="&quot;A soma &#233;&quot; &amp;soma&amp;&quot;!&quot;" newline="True"/>
+        </body>
+    </function>
+</flowgorithm>

@@ -1,0 +1,27 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="3.0">
+    <attributes>
+        <attribute name="name" value=""/>
+        <attribute name="authors" value="Tec_Dev_2023"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2023-05-12 12:07:23 "/>
+        <attribute name="created" value="VGVjX0Rldl8yMDIzO0VTTjExOE5HOVBONFQzOzIwMjMtMDUtMTI7IjExOjE0OjA4ICI7MzA4MA=="/>
+        <attribute name="edited" value="VGVjX0Rldl8yMDIzO0VTTjExOE5HOVBONFQzOzIwMjMtMDUtMTI7IjEyOjA3OjIzICI7MjszMTg5"/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="comeco, valor, final" type="Integer" array="False" size=""/>
+            <output expression="&quot;tabuada de qual numero?&quot;" newline="True"/>
+            <input variable="valor"/>
+            <output expression="&quot;comecar a tabuada com qual valor ?&quot;" newline="True"/>
+            <input variable="comeco"/>
+            <output expression="&quot;fazer a tabuada ate qual valor?&quot;" newline="True"/>
+            <input variable="final"/>
+            <while expression="final&gt;= comeco">
+                <output expression="valor&amp;&quot;x&quot;&amp;comeco&amp;&quot;=&quot;&amp;valor*comeco" newline="True"/>
+                <assign variable="comeco" expression="comeco+1"/>
+            </while>
+        </body>
+    </function>
+</flowgorithm>

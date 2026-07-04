@@ -1,0 +1,35 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="3.0">
+    <attributes>
+        <attribute name="name" value=""/>
+        <attribute name="authors" value="Tec_Dev_2023"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2023-04-27 01:58:52 "/>
+        <attribute name="created" value="VGVjX0Rldl8yMDIzO0VTTjExOE5HOVBONFQzOzIwMjMtMDQtMjc7IjAxOjUwOjIyICI7MzA4MA=="/>
+        <attribute name="edited" value="VGVjX0Rldl8yMDIzO0VTTjExOE5HOVBONFQzOzIwMjMtMDQtMjc7IjAxOjU4OjUyICI7MTszMTk5"/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="idade" type="Integer" array="False" size=""/>
+            <output expression="&quot;Bem-vindo ao Clube de Futebol!&quot;" newline="True"/>
+            <output expression="&quot;Informe-nos sua idade:&quot;" newline="True"/>
+            <input variable="idade"/>
+            <if expression="idade &lt;= 13">
+                <then>
+                    <output expression="&quot;Voc&#234; &#233; do Clube Infantil!&quot;" newline="True"/>
+                </then>
+                <else>
+                    <if expression="(idade &gt; 13) &amp;&amp; (idade &lt;= 17)">
+                        <then>
+                            <output expression="&quot;Voc&#234; &#233; do Clube Juvenil!&quot;" newline="True"/>
+                        </then>
+                        <else>
+                            <output expression="&quot;Voc&#234; &#233; do Clube Profissonal!&quot;" newline="True"/>
+                        </else>
+                    </if>
+                </else>
+            </if>
+        </body>
+    </function>
+</flowgorithm>

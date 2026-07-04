@@ -1,0 +1,28 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="3.0">
+    <attributes>
+        <attribute name="name" value=""/>
+        <attribute name="authors" value="Aluno"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2023-04-13 07:24:38 "/>
+        <attribute name="created" value="QWx1bm87RVNOMTE4Tkc5UE40VDM7MjAyMy0wNC0xMzsiMDc6MjM6MzkgIjsyNjQw"/>
+        <attribute name="edited" value="QWx1bm87RVNOMTE4Tkc5UE40VDM7MjAyMy0wNC0xMzsiMDc6MjM6NDIgIjsxO0FsdW5vO0VTTjExOE5HOVBONFQzOzIwMjMtMDMtMjM7IjA4OjUxOjU5ICI7ZXhlbXBsbzIuZnByZzs2Nzkz"/>
+        <attribute name="edited" value="QWx1bm87RVNOMTE4Tkc5UE40VDM7MjAyMy0wNC0xMzsiMDc6MjQ6MzggIjsxOzI3NDg="/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="Idade" type="Integer" array="False" size=""/>
+            <output expression="&quot;Informe a sua idade&quot;" newline="True"/>
+            <input variable="Idade"/>
+            <if expression="Idade &gt;= 18">
+                <then>
+                    <output expression="&quot;Voc&#234; &#233; maior de idade.Ent&#227;o, pode dirigir&quot;" newline="True"/>
+                </then>
+                <else>
+                    <output expression="&quot;voc&#234; &#233; menor de idade. Ent&#227;o, n&#227;o pode dirigir&quot;" newline="True"/>
+                </else>
+            </if>
+        </body>
+    </function>
+</flowgorithm>

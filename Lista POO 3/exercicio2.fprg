@@ -1,0 +1,25 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="3.0">
+    <attributes>
+        <attribute name="name" value=""/>
+        <attribute name="authors" value="Aluno"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2023-03-23 11:21:25 "/>
+        <attribute name="created" value="QWx1bm87RVNOMTE4Tkc5UE40VDM7MjAyMy0wMy0yMzsiMTE6MTE6MjkgIjsyNjMx"/>
+        <attribute name="edited" value="QWx1bm87RVNOMTE4Tkc5UE40VDM7MjAyMy0wMy0yMzsiMTE6MjE6MjUgIjsxOzI3MzY="/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="base, altura, largura, mutiplicacao" type="Integer" array="False" size=""/>
+            <output expression="&quot;informe a base&quot;" newline="True"/>
+            <input variable="base"/>
+            <output expression="&quot;informe a altura&quot;" newline="True"/>
+            <input variable="altura"/>
+            <output expression="&quot;Informe a largura&quot;" newline="True"/>
+            <input variable="largura"/>
+            <assign variable="multiplicacao" expression="base + altura + largura"/>
+            <output expression="&quot;o valor do paralelepipedo &#233;: &quot;&amp;multiplicacao&amp; &quot;!&quot;" newline="True"/>
+        </body>
+    </function>
+</flowgorithm>

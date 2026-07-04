@@ -1,0 +1,41 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="3.0">
+    <attributes>
+        <attribute name="name" value=""/>
+        <attribute name="authors" value="Aluno"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2023-03-31 02:34:48 "/>
+        <attribute name="created" value="QWx1bm87RVNOMTE4Tkc5UE40VDM7MjAyMy0wMy0zMTsiMDE6NDg6MTMgIjsyNjMy"/>
+        <attribute name="edited" value="QWx1bm87RVNOMTE4Tkc5UE40VDM7MjAyMy0wMy0zMTsiMDI6MzQ6NDggIjsxOzI3NDQ="/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="nota1, nota2, nota3" type="Real" array="False" size=""/>
+            <declare name="valor" type="Real" array="False" size=""/>
+            <output expression="&quot;infome o valor da nota 1 &quot;" newline="True"/>
+            <input variable="nota1"/>
+            <output expression="&quot;Informe o valor da nota2&quot;" newline="True"/>
+            <input variable="nota2"/>
+            <output expression="&quot;Informe o valor da nota 3 &quot;" newline="True"/>
+            <input variable="nota3"/>
+            <assign variable="valor" expression="(nota1 + nota2 + nota3)/3"/>
+            <if expression="valor &gt;=7">
+                <then>
+                    <output expression="&quot;Aprovado&quot;" newline="True"/>
+                </then>
+                <else>
+                    <if expression="valor &gt;=4">
+                        <then>
+                            <output expression="&quot;recupera&#231;&#227;o&quot;" newline="True"/>
+                        </then>
+                        <else>
+                            <output expression="&quot;reprovado&quot;" newline="True"/>
+                        </else>
+                    </if>
+                </else>
+            </if>
+            <output expression="&quot;O aluno esta &quot;&amp;valor&amp;&quot;&quot;" newline="True"/>
+        </body>
+    </function>
+</flowgorithm>

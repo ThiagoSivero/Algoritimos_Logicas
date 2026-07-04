@@ -1,0 +1,38 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="3.0">
+    <attributes>
+        <attribute name="name" value=""/>
+        <attribute name="authors" value="Tec_Dev_2023"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2023-04-27 01:28:59 "/>
+        <attribute name="created" value="VGVjX0Rldl8yMDIzO0VTTjExOE5HOVBONFQzOzIwMjMtMDQtMjc7IjAxOjExOjM0ICI7MzA4MA=="/>
+        <attribute name="edited" value="VGVjX0Rldl8yMDIzO0VTTjExOE5HOVBONFQzOzIwMjMtMDQtMjc7IjAxOjI4OjU5ICI7MTszMjAz"/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="resposta" type="String" array="False" size=""/>
+            <output expression="&quot;Verificar uma resposta&quot;" newline="True"/>
+            <output expression="&quot;Deseja continuar? (sim)&quot;" newline="True"/>
+            <input variable="resposta"/>
+            <if expression="resposta = &quot;S&quot;">
+                <then>
+                    <output expression="&quot;Voc&#234; respondeu sim&quot;" newline="True"/>
+                </then>
+                <else/>
+            </if>
+            <if expression="resposta = &quot;N&quot;">
+                <then>
+                    <output expression="&quot;Voc&#234; respondeu N&#227;o!&quot;" newline="True"/>
+                </then>
+                <else/>
+            </if>
+            <if expression="(resposta &lt;&gt; &quot;N&quot;) &amp;&amp;(resposta &lt;&gt; &quot;S&quot;)">
+                <then>
+                    <output expression="&quot;Resposta inv&#225;lida&quot;" newline="True"/>
+                </then>
+                <else/>
+            </if>
+        </body>
+    </function>
+</flowgorithm>

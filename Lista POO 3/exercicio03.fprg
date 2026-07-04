@@ -1,0 +1,23 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="3.0">
+    <attributes>
+        <attribute name="name" value=""/>
+        <attribute name="authors" value="Aluno"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2023-03-31 02:41:14 "/>
+        <attribute name="created" value="QWx1bm87RVNOMTE4Tkc5UE40VDM7MjAyMy0wMy0zMTsiMDI6MzY6MTUgIjsyNjMy"/>
+        <attribute name="edited" value="QWx1bm87RVNOMTE4Tkc5UE40VDM7MjAyMy0wMy0zMTsiMDI6NDE6MTQgIjsxOzI3MzU="/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="dolar, reais, valor" type="Real" array="False" size=""/>
+            <output expression="&quot;Informe o valor em reais&quot;" newline="True"/>
+            <input variable="reais"/>
+            <output expression="&quot;Informe o valor do Dolar Hoje em dia&quot;" newline="True"/>
+            <input variable="dolar"/>
+            <assign variable="valor" expression="reais * dolar"/>
+            <output expression="&quot;Valor convertido &quot;&amp;valor&amp;&quot;&quot;" newline="True"/>
+        </body>
+    </function>
+</flowgorithm>

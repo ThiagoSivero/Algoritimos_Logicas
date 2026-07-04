@@ -1,0 +1,42 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="3.0">
+    <attributes>
+        <attribute name="name" value=""/>
+        <attribute name="authors" value="Tec_Dev_2023"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2023-05-04 07:22:07 "/>
+        <attribute name="created" value="VGVjX0Rldl8yMDIzO0VTTjExOE5HOVBONFQzOzIwMjMtMDQtMjc7IjAzOjEyOjA0ICI7MzA4MA=="/>
+        <attribute name="edited" value="VGVjX0Rldl8yMDIzO0VTTjExOE5HOVBONFQzOzIwMjMtMDUtMDQ7IjA3OjIyOjA3ICI7MjszMTkz"/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="operacao" type="String" array="False" size=""/>
+            <declare name="numero1, numero2, soma, subtracao, multiplicacao, divisao" type="Real" array="False" size=""/>
+            <output expression="&quot;informe o numero1&quot;" newline="True"/>
+            <input variable="numero1"/>
+            <output expression="&quot;informe o numero2&quot;" newline="True"/>
+            <input variable="numero2"/>
+            <if expression="&quot;Se soma&quot;">
+                <then>
+                    <assign variable="soma" expression="numero1 + numero2"/>
+                </then>
+                <else>
+                    <if expression="&quot;Se subtracao&quot;">
+                        <then>
+                            <assign variable="subtracao" expression="numero1-numero2"/>
+                        </then>
+                        <else>
+                            <if expression="&quot;se multiplicao&quot;">
+                                <then>
+                                    <assign variable="multiplicacao" expression="numero1*numero2"/>
+                                </then>
+                                <else/>
+                            </if>
+                        </else>
+                    </if>
+                </else>
+            </if>
+        </body>
+    </function>
+</flowgorithm>
